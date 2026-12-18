@@ -2,9 +2,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import { z } from "zod";
 import { toast } from "sonner";
-import { Mail, Phone, MapPin, MessageCircle, Clock, Send } from "lucide-react";
+import { Mail, Phone, MessageCircle, Clock, Send } from "lucide-react";
 import { PageHero, SocialLinks, whatsappHref } from "@/components/site/Layout";
-import { img, contact, services } from "@/content/site";
+import { contact, services } from "@/content/site";
 import studioFade from "@/assets/studio-fade.jpeg";
 
 export const contactSchema = z.object({
@@ -115,10 +115,6 @@ function Contact() {
               <p className="flex gap-3"><Mail className="h-5 w-5 text-gold" />{contact.email}</p>
               <p className="flex gap-3"><Phone className="h-5 w-5 text-gold" />{contact.phone}</p>
               <p className="flex gap-3"><Clock className="h-5 w-5 text-gold" />{contact.hours}</p>
-            </div>
-            <div className="overflow-hidden rounded-[2rem] bg-charcoal">
-              <img src={img("1598488035139-bdbb2231ce04", 800)} alt="Be Believer studio" loading="lazy" className="h-44 w-full object-cover opacity-80" />
-              <div className="p-6"><p className="font-display text-2xl uppercase">Studio location</p><p className="mt-2 flex gap-2 text-cream/75"><MapPin className="h-5 w-5 shrink-0 text-gold" />{contact.address}</p></div>
             </div>
             <div className="rounded-[2rem] border border-cream/10 p-6"><p className="mb-4 font-bold">Follow the show</p><SocialLinks /></div>
           </div>

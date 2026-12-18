@@ -15,7 +15,6 @@ export const contact = {
   phone: "+91 8796925778",
   whatsapp: "918796925778", // digits only with country code, e.g. 919999999999
   email: "contact@himanshumavi.com",
-  address: "BHEL Society, Sector 17, Noida 201301",
   hours: "Mon–Sat, 10am–8pm",
 };
 

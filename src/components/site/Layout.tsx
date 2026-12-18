@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
-import { Menu, X, Youtube, Instagram, Facebook, Mail, Phone, MapPin, MessageCircle, Mic, Music2, Linkedin } from "lucide-react";
+import { Menu, X, Youtube, Instagram, Facebook, Mail, Phone, MessageCircle, Mic, Music2, Linkedin } from "lucide-react";
 import { contact, socials } from "@/content/site";
 
 const nav = [
@@ -92,7 +92,6 @@ export function Footer() {
             <ul className="space-y-3 text-cream/80">
               <li className="flex gap-2"><Phone className="h-4 w-4 shrink-0 mt-1" />{contact.phone}</li>
               <li className="flex gap-2"><Mail className="h-4 w-4 shrink-0 mt-1" />{contact.email}</li>
-              <li className="flex gap-2"><MapPin className="h-4 w-4 shrink-0 mt-1" />{contact.address}</li>
             </ul>
           </div>
         </div>
